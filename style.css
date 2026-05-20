@@ -1,0 +1,54 @@
+.grid{
+  width: 560px;
+  height: 560px;
+  border: solid rgb(16, 16, 94);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.grid div{
+  width: 20px;
+  height: 20px;
+  border: solid rgb(255, 255, 255);
+  box-sizing: border-box;
+}
+
+.pac-dot{
+  background-color: rgb(88, 185, 88);
+  border: 5px solid wheat;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+.wall{
+  background-color: blue;
+}
+
+.ghost-lair{
+  background-color: aquamarine;
+}
+
+.power-pellet{
+  background-color: rgb(34, 134, 34);
+}
+
+.blinky{
+  background-color: red;
+}
+
+.inky{
+  background-color: rgb(9, 82, 82);
+}
+
+.pinky{
+  background-color: rgb(255, 79, 108);
+}
+
+.clyde{
+  background-color: rgb(253, 165, 0);
+}
+
+.pac-man{
+  background-color: yellow;
+  border-radius: 10px;
+}
